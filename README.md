@@ -14,6 +14,7 @@ Visit my main portal: [**repo.lai.codes**](https://repo.lai.codes)
 This index is automatically synchronized with my latest GitHub activity.
 
 <!-- REPO_LIST_START -->
+- [Tototofu123](https://tototofu123.github.io/tototofu123) - GitHub profile of Lai Man To
 - [Mywebsite](https://tototofu123.github.io/mywebsite) - Personal portfolio website showcasing software engineering projects, AI experiments, and technical skills.
 - [Openhere](https://tototofu123.github.io/openhere) - Apps open where you are — free single-file AutoHotkey v2 tray utility that moves every newly opened window to the monitor your mouse cursor is on (idea 032)
 - [Stm32](https://tototofu123.github.io/stm32) - Embedded tank combat wargame on STM32F103VET6 featuring WiFi control, AI bots, and real-time HUD.
