@@ -1,0 +1,34 @@
+# Lai Man To
+
+Lai Man To is an AI engineer in Hong Kong. He studies Computer Engineering and AI at HKUST and graduates in spring 2027. He builds local AI tools and web projects.
+
+## Contact
+- Email: tototofu0601@gmail.com
+- GitHub: https://github.com/tototofu123
+- LinkedIn: https://www.linkedin.com/in/lai-man-to
+
+## Portfolio
+- https://tototofu.com/ : Main portfolio
+- https://lai.codes/ : Portfolio with CVs
+- https://tototofu.com/certificates : All 64 certificates
+
+## Demos
+- https://tototofu123.github.io/mini-projects : Mini projects, games and small tools
+- https://tototofu123.github.io/music-shuffler : Music shuffler, playlist randomiser
+- https://tototofu123.github.io/CypherLabEncryption : CypherLab, encryption methods demo
+- https://tototofu123.github.io/food-truck-game : Food truck game, lofi prototype
+
+## Projects
+- https://github.com/tototofu123/perihel : Perihel, local AI companion
+- https://github.com/tototofu123/agent-bus : Agent bus, local message bus for AI agents
+- https://github.com/tototofu123/openhere : OpenHere, window placement utility
+- https://github.com/tototofu123/hk-bus-fetch : Hong Kong bus arrival finder
+- https://github.com/tototofu123/ocr-mcp : OCR model comparison platform
+- https://github.com/tototofu123/stm32 : STM32 tank game
+- https://github.com/tototofu123/inclusive-tourism-decision-platform : Inclusive tourism decision platform, hackathon project
+- https://hkustclimbingsociety.vercel.app/ : HKUST Climbing Society site
+
+## Daily
+- https://tototofu.eu.cc/ : Perihel daily report
+- https://laimanto.eu.cc/ : LinkedIn status
+- https://totolai.eu.cc/ : Recent public commits
