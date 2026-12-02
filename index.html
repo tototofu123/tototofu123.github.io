@@ -70,18 +70,8 @@ a:hover, a:active { text-decoration-thickness: 2px; }
 .project p:first-of-type { margin-top: var(--space-sm); }
 footer { padding-top: var(--space-md); padding-bottom: var(--space-xl); }
 footer p { margin-bottom: var(--space-xs); }
-#ad { position: fixed; right: var(--space-md); bottom: var(--space-md); width: 280px; background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule-2); padding: var(--space-sm); z-index: 10; }
-#ad a { display: flex; gap: var(--space-xs); text-decoration: none; color: var(--color-ink); }
-#ad a:hover, #ad a:active { text-decoration: none; }
-#ad .icon { width: 32px; height: 32px; border: var(--rule-hair) solid var(--color-rule-2); display: flex; align-items: center; justify-content: center; font-size: var(--text-lg); font-family: var(--font-display); font-weight: var(--display-weight); flex: none; }
-#ad a > span:last-child { display: block; }
-#ad .name { display: block; font-size: var(--text-sm); font-family: var(--font-display); font-weight: var(--display-weight); margin: 0; }
-#ad .desc { display: block; font-size: var(--text-xs); color: var(--color-muted); margin: var(--space-3xs) 0 0 0; }
-#adClose { position: absolute; top: var(--space-2xs); right: var(--space-xs); border: 0; background: none; color: var(--color-muted); font-size: var(--text-md); cursor: pointer; padding: var(--space-2xs); }
-#adClose:hover, #adClose:active { color: var(--color-ink); }
 @media (max-width: 40rem) {
   header, main, footer { padding-inline: var(--space-md); }
-  #ad { left: var(--space-md); right: var(--space-md); width: auto; }
 }
     </style>
   </head>
@@ -206,13 +196,6 @@ footer p { margin-bottom: var(--space-xs); }
       </p>
       <div id="footer-ad" hidden></div>
     </footer>
-    <div id="ad">
-      <button id="adClose" aria-label="Close">x</button>
-      <a id="adLink" href="https://tototofu.com/" target="_blank" rel="noopener">
-        <span class="icon" id="adIcon">T</span>
-        <span><span class="name" id="adName">tototofu.com</span><span class="desc" id="adDesc">Main site and certificates.</span></span>
-      </a>
-    </div>
     <script>
       function loadSheet(href) {
         var l = document.createElement("link");
@@ -225,25 +208,6 @@ footer p { margin-bottom: var(--space-xs); }
       loadSheet("./tokens.css");
       loadSheet("./base.css");
       loadSheet("https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@700&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap");
-      function showAd() {
-      var ads = [
-        { name: "tototofu.com", desc: "Main site and certificates.", url: "https://tototofu.com/", icon: "T" },
-        { name: "Certificates", desc: "64 verified certificates.", url: "https://tototofu.com/certificates", icon: "C" },
-        { name: "Perihel daily", desc: "Daily AI news digest.", url: "https://tototofu.eu.cc/", icon: "P" },
-        { name: "LinkedIn status", desc: "Current status and roles.", url: "https://laimanto.eu.cc/", icon: "L" },
-        { name: "Recent commits", desc: "Latest public GitHub activity.", url: "https://totolai.eu.cc/", icon: "G" },
-        { name: "music-shuffler", desc: "Shuffle a playlist and rediscover songs.", url: "https://tototofu123.github.io/music-shuffler/", icon: "M" },
-        { name: "mini-projects", desc: "Small games and teaching tools.", url: "https://tototofu123.github.io/mini-projects/", icon: "M" },
-        { name: "HKUST Climbing Society", desc: "Climbing society website.", url: "https://hkustclimbingsociety.vercel.app/", icon: "H" }
-      ];
-      var pick = ads[Math.floor(Math.random() * ads.length)];
-      document.getElementById("adLink").href = pick.url;
-      document.getElementById("adIcon").textContent = pick.icon;
-      document.getElementById("adName").textContent = pick.name;
-      document.getElementById("adDesc").textContent = pick.desc;
-      document.getElementById("adClose").onclick = function () { document.getElementById("ad").style.display = "none"; };
-      }
-      if (document.readyState === "complete") { showAd(); } else { window.addEventListener("load", showAd); }
     </script>
     <script>
     (function () {
