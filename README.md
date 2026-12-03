@@ -28,3 +28,11 @@ This index is automatically synchronized with my latest GitHub activity.
 - [Perihel](https://tototofu123.github.io/perihel) - Perihel — local-first desktop companion. Hold Right Ctrl to dictate on-device, capture fleeting thoughts, resurface them at smart times. Rust + sherpa-onnx, no cloud. v2 unifies the app and dictation sidecar.
 - [Hkust_climb_soc_web](https://tototofu123.github.io/hkust_climb_soc_web) - The HKUST Climbing Society Webpage
 <!-- REPO_LIST_END -->
+
+---
+
+Lai Man To, AI engineer, Hong Kong. HKUST Computer Engineering and AI, graduating spring 2027.
+
+- Portfolio: https://tototofu.com
+- Portfolio: https://lai.codes
+- Projects hub: https://tototofu123.github.io/
