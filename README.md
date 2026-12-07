@@ -17,7 +17,7 @@ This index is automatically synchronized with my latest GitHub activity.
 - [Openhere](https://tototofu123.github.io/openhere) - Apps open where you are — free single-file AutoHotkey v2 tray utility that moves every newly opened window to the monitor your mouse cursor is on (idea 032)
 - [Ocr Mcp](https://tototofu123.github.io/ocr-mcp) - OCR Model Comparison Platform — benchmarks PaddleOCR, LightOnOCR, olmOCR, Chandra OCR, Dots MOCR, and Infinity Parser via llama.cpp
 - [Mini Projects](https://tototofu123.github.io/mini-projects) - Small self-contained experiments: games, visual toys, teaching tools and throwaway scripts. Merged from 13 standalone repos with full history preserved.
-- [Tototofu123](https://github.com/tototofu123) - GitHub profile of Lai Man To
+- [Tototofu123](https://tototofu123.github.io/tototofu123) - GitHub profile of Lai Man To
 - [Mywebsite](https://tototofu123.github.io/mywebsite) - Personal portfolio website showcasing software engineering projects, AI experiments, and technical skills.
 - [Stm32](https://tototofu123.github.io/stm32) - Embedded tank combat wargame on STM32F103VET6 featuring WiFi control, AI bots, and real-time HUD.
 - [Inclusive Tourism Decision Platform](https://tototofu123.github.io/inclusive-tourism-decision-platform) - Hackathon project for an inclusive tourism and accessibility decision intelligence platform for Kowloon and later all Hong Kong.
