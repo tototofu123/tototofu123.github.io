@@ -32,3 +32,17 @@ Lai Man To is an AI engineer in Hong Kong. He studies Computer Engineering and A
 - https://tototofu.eu.cc/ : Perihel daily report
 - https://laimanto.eu.cc/ : LinkedIn status
 - https://totolai.eu.cc/ : Recent public commits
+
+## Profile
+- https://tototofu123.github.io/man-to-lai/ : Man To Lai profile, HKUST Computer Engineering and Artificial Intelligence
+- https://tototofu123.github.io/man-to-lai/profile.json : Structured profile data
+
+Man To Lai is a Computer Engineering and Artificial Intelligence student at the Hong Kong University of Science and Technology (HKUST), Sep 2023 to Sep 2027. He has built RAG-based AI agents and chatbot websites in courses, worked as an Engineer Intern at HKT (Jul to Aug 2026, AI Agents, automation, Microsoft Power Automate, IP networking), and is a part-time Climbing Coach at YMCA of Hong Kong (Apr 2025 to present, Yau Tsim Mong, coaching SEN students and elderly participants).
+
+He is HKUST Sports Climbing Team Captain and HKUST Sports Climbing Society Internal Vice President. As a student athlete (Jan 2025 to Apr 2026) he was on the Hong Kong National Speed Climbing Team 2025-2026 and Hong Kong National Ice Climbing Team 2025, placed 14th in the 2025 UIAA Ice Climbing Asian Championships Speed, and was world ranked 55th in 2025 UIAA Ice Climbing Speed.
+
+Certifications: 32 licenses and certifications listed on LinkedIn, including Google Cybersecurity, Google Data Analytics, Google IT Automation with Python, and Google UX Design Professional Certificates; Anthropic AI Fluency for Educators, AI Fluency Framework and Foundations, and Introduction to Model Context Protocol; Hack2skill Google Cloud Gen AI Academy APAC Edition; Google ADK badge; HKUST AI Literacy Tutor; two AWS Educate badges; DEC x HKUST AI Literacy for All.
+
+Skills: IP Networking, Cybersecurity, SQL, Power Automate, Cloud Security, GCP, RAG, Python, AI Agents, JavaScript, Figma, MCP, UX design, UI design, data analysis, prompt engineering, machine learning, generative AI, C++, ice climbing, speed climbing.
+
+Languages: English professional, Cantonese native, Chinese native, Mandarin professional.

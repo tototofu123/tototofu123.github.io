@@ -1,0 +1,155 @@
+{
+  "name": "Man To Lai",
+  "headline": "HKUST Computer Engineering and Artificial Intelligence",
+  "location": "Hong Kong",
+  "profileUrl": "https://tototofu123.github.io/man-to-lai/",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/lai-man-to/",
+    "website": "https://lai.codes",
+    "github": "https://github.com/tototofu123"
+  },
+  "education": [
+    {
+      "institution": "Hong Kong University of Science and Technology (HKUST)",
+      "degree": "Bachelor of Engineering",
+      "field": "Computer Engineering and Artificial Intelligence",
+      "start": "2023-09",
+      "end": "2027-09",
+      "activities": [
+        "HKUST Sports Climbing Team Captain",
+        "HKUST Sports Climbing Society Internal Vice President",
+        "Built RAG-based AI agents and chatbot websites in courses",
+        "Led team in competitions",
+        "Organised competitions and events"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Climbing Coach",
+      "organization": "YMCA of Hong Kong",
+      "type": "Part-time",
+      "start": "2025-04",
+      "end": null,
+      "location": "Yau Tsim Mong, Hong Kong",
+      "description": "Coaching SEN students and elderly participants."
+    },
+    {
+      "title": "Engineer Intern",
+      "organization": "HKT",
+      "start": "2026-07",
+      "end": "2026-08",
+      "skills": [
+        "AI Agents",
+        "automation",
+        "Microsoft Power Automate",
+        "IP networking"
+      ]
+    },
+    {
+      "title": "Student Athlete",
+      "start": "2025-01",
+      "end": "2026-04",
+      "achievements": [
+        "Hong Kong National Speed Climbing Team, 2025-2026",
+        "Hong Kong National Ice Climbing Team, 2025",
+        "14th in 2025 UIAA Ice Climbing Asian Championships Speed",
+        "World ranked 55th in 2025 UIAA Ice Climbing Speed"
+      ]
+    }
+  ],
+  "certifications": {
+    "totalListedOnLinkedIn": 32,
+    "named": [
+      {
+        "name": "Google Cybersecurity Professional Certificate",
+        "issuer": "Google"
+      },
+      {
+        "name": "Google Data Analytics Professional Certificate",
+        "issuer": "Google"
+      },
+      {
+        "name": "Google IT Automation with Python Professional Certificate",
+        "issuer": "Google"
+      },
+      {
+        "name": "Google UX Design Professional Certificate",
+        "issuer": "Google"
+      },
+      {
+        "name": "AI Fluency for Educators",
+        "issuer": "Anthropic"
+      },
+      {
+        "name": "AI Fluency Framework and Foundations",
+        "issuer": "Anthropic"
+      },
+      {
+        "name": "Introduction to Model Context Protocol",
+        "issuer": "Anthropic"
+      },
+      {
+        "name": "Google Cloud Gen AI Academy APAC Edition",
+        "issuer": "Hack2skill"
+      },
+      {
+        "name": "Google ADK badge",
+        "issuer": "Google"
+      },
+      {
+        "name": "AI Literacy Tutor",
+        "issuer": "HKUST"
+      },
+      {
+        "name": "AWS Educate badges (2)",
+        "issuer": "AWS Educate"
+      },
+      {
+        "name": "AI Literacy for All",
+        "issuer": "DEC x HKUST"
+      }
+    ]
+  },
+  "skills": [
+    "IP Networking",
+    "Cybersecurity",
+    "SQL",
+    "Power Automate",
+    "Cloud Security",
+    "GCP",
+    "RAG",
+    "Python",
+    "AI Agents",
+    "JavaScript",
+    "Figma",
+    "MCP",
+    "UX design",
+    "UI design",
+    "data analysis",
+    "prompt engineering",
+    "machine learning",
+    "generative AI",
+    "C++",
+    "ice climbing",
+    "speed climbing"
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "proficiency": "professional"
+    },
+    {
+      "language": "Cantonese",
+      "proficiency": "native"
+    },
+    {
+      "language": "Chinese",
+      "proficiency": "native"
+    },
+    {
+      "language": "Mandarin",
+      "proficiency": "professional"
+    }
+  ]
+}
