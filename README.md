@@ -24,7 +24,7 @@ This index is automatically synchronized with my latest GitHub activity.
 - [Inclusive Tourism Decision Platform](https://tototofu123.github.io/inclusive-tourism-decision-platform) - Hackathon project for an inclusive tourism and accessibility decision intelligence platform for Kowloon and later all Hong Kong.
 - [Hk Bus Fetch](https://tototofu123.github.io/hk-bus-fetch) - Real-time Hong Kong bus arrival (ETA) finder using KMB API and geolocation for smart route planning.
 - [CypherLabEncryption](https://tototofu123.github.io/CypherLabEncryption) - A demonstration and simulation of some major encryption methods with simulation and basic description of the method
-- [Music Shuffler](https://tototofu123.github.io/music-shuffler) - Smart web-based music playlist shuffler for randomizing and discovering tracks via web interfaces.
+- [ShuffleRip](https://tototofu123.github.io/shufflerip) - Smart web-based music playlist shuffler for randomizing and discovering tracks via web interfaces.
 - [Agent Bus](https://tototofu123.github.io/agent-bus) - Local message bus for heterogeneous AI agents - rooms, presence, claims, handoff (idea 029)
 - [Perihel](https://tototofu123.github.io/perihel) - Perihel — local-first desktop companion. Hold Right Ctrl to dictate on-device, capture fleeting thoughts, resurface them at smart times. Rust + sherpa-onnx, no cloud. v2 unifies the app and dictation sidecar.
 - [Hkust_climb_soc_web](https://tototofu123.github.io/hkust_climb_soc_web) - The HKUST Climbing Society Webpage
