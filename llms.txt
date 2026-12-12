@@ -14,7 +14,7 @@ Lai Man To is an AI engineer in Hong Kong. He studies Computer Engineering and A
 
 ## Demos
 - https://tototofu123.github.io/mini-projects : Mini projects, games and small tools
-- https://tototofu123.github.io/music-shuffler : Music shuffler, playlist randomiser
+- https://tototofu123.github.io/shufflerip : ShuffleRip, playlist randomiser
 - https://tototofu123.github.io/CypherLabEncryption : CypherLab, encryption methods demo
 - https://tototofu123.github.io/food-truck-game : Food truck game, lofi prototype
 
