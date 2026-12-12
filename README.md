@@ -14,6 +14,7 @@ Visit my main portal: [**repo.lai.codes**](https://repo.lai.codes)
 This index is automatically synchronized with my latest GitHub activity.
 
 <!-- REPO_LIST_START -->
+- [Man To Lai](https://tototofu123.github.io/man-to-lai) - Man To Lai, HKUST Computer Engineering and AI, AI engineer portfolio and certifications
 - [Openhere](https://tototofu123.github.io/openhere) - Apps open where you are — free single-file AutoHotkey v2 tray utility that moves every newly opened window to the monitor your mouse cursor is on (idea 032)
 - [Ocr Mcp](https://tototofu123.github.io/ocr-mcp) - OCR Model Comparison Platform — benchmarks PaddleOCR, LightOnOCR, olmOCR, Chandra OCR, Dots MOCR, and Infinity Parser via llama.cpp
 - [Mini Projects](https://tototofu123.github.io/mini-projects) - Small self-contained experiments: games, visual toys, teaching tools and throwaway scripts. Merged from 13 standalone repos with full history preserved.
