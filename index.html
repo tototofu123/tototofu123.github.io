@@ -6,26 +6,49 @@
     <meta name="google-site-verification" content="7Nw63ez69SumgCMFgdwMA1h52XqnajVaJ4Jbdd2-S3M" />
     <meta name="color-scheme" content="light" />
     <link rel="icon" href="data:," />
-    <title>Man To Lai</title>
-    <meta name="description" content="Man To Lai, AI engineer, HKUST Computer Engineering and AI. Projects, certificates, and daily updates in one place." />
+    <title>Man To Lai, AI projects, demos and certificates</title>
+    <meta name="description" content="Man To Lai is an HKUST Computer Engineering and AI student in Hong Kong. This hub collects his public AI, web and embedded projects, live demos, profile and certificates." />
+    <link rel="canonical" href="https://tototofu123.github.io/" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Man To Lai, AI projects, demos and certificates" />
+    <meta property="og:description" content="Public AI, web and embedded projects by Man To Lai, with live demos, source code, profile and certificates." />
+    <meta property="og:url" content="https://tototofu123.github.io/" />
+    <meta name="twitter:card" content="summary" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Lai Man To",
-  "jobTitle": "AI Engineer",
-  "url": "https://tototofu.com/",
-  "dateModified": "2026-12-07",
-  "email": "tototofu0601@gmail.com",
-  "alumniOf": {
-    "@type": "CollegeOrUniversity",
-    "name": "The Hong Kong University of Science and Technology"
-  },
-  "sameAs": [
-    "https://github.com/tototofu123",
-    "https://www.linkedin.com/in/lai-man-to",
-    "https://lai.codes/",
-    "https://tototofu123.github.io/"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://tototofu123.github.io/#website",
+      "url": "https://tototofu123.github.io/",
+      "name": "Man To Lai project hub",
+      "description": "Public AI, web and embedded projects by Man To Lai, with live demos, source code, profile and certificates.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-15",
+      "author": { "@id": "https://tototofu123.github.io/man-to-lai/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://tototofu123.github.io/man-to-lai/#person",
+      "name": "Man To Lai",
+      "alternateName": "Lai Man To",
+      "jobTitle": "Computer Engineering and Artificial Intelligence student",
+      "url": "https://tototofu123.github.io/man-to-lai/",
+      "email": "tototofu0601@gmail.com",
+      "address": { "@type": "PostalAddress", "addressLocality": "Hong Kong" },
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "The Hong Kong University of Science and Technology"
+      },
+      "sameAs": [
+        "https://tototofu.com/",
+        "https://lai.codes/",
+        "https://github.com/tototofu123",
+        "https://www.linkedin.com/in/lai-man-to"
+      ]
+    }
   ]
 }
 </script>
@@ -70,6 +93,11 @@ header { padding-top: var(--space-xl); }
 header .lead { margin-top: var(--space-md); }
 .links { margin-top: var(--space-md); display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); }
 .links a { display: inline-flex; align-items: center; min-height: var(--space-xl); }
+nav[aria-label="Primary"] { margin-top: var(--space-md); display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); }
+nav[aria-label="Primary"] a { display: inline-flex; align-items: center; min-height: var(--space-xl); }
+.route-list { margin: 0; padding-left: 1.25rem; }
+.route-list li { margin-bottom: var(--space-sm); }
+.route-list li:last-child { margin-bottom: 0; }
 .rule--double { box-sizing: content-box; height: 2px; border: 0; border-block: var(--rule-hair) solid var(--color-rule-2); margin: var(--space-lg) 0 0 0; }
 main + .rule--double { margin-top: var(--space-xl); }
 main > section { margin-top: var(--space-xl); }
@@ -99,27 +127,77 @@ footer p { margin-bottom: var(--space-xs); }
   <body>
     <header>
       <h1>Man To Lai</h1>
-      <p class="lead">Computer Engineering and AI student at HKUST, graduating spring 2027. Public projects collected in one place.</p>
+      <p class="lead">Computer Engineering and AI student at HKUST in Hong Kong, graduating spring 2027. This hub collects public projects, live demos, certificates and background in one place, so the work can be checked without hunting through separate repos.</p>
       <p class="links">
         <a href="https://tototofu.com/">tototofu.com</a>
+        <a href="https://lai.codes/">lai.codes</a>
         <a href="https://www.linkedin.com/in/lai-man-to">LinkedIn</a>
         <a href="https://github.com/tototofu123">GitHub</a>
         <a href="./man-to-lai/">Profile</a>
       </p>
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#selected-work">Selected work</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#projects">All projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
       <hr class="rule--double" />
     </header>
 
     <main>
+      <section aria-labelledby="about">
+        <h2 id="about">About</h2>
+        <p>Man To Lai studies Computer Engineering and Artificial Intelligence at the Hong Kong University of Science and Technology. The work here sits across AI agents, local AI tools, web apps and embedded systems. Some projects came from courses and a hackathon, some from daily problems, and some from testing what small models and small computers can actually do.</p>
+        <p>Outside coursework, he worked as an Engineer Intern at HKT in July and August 2026, on AI agents, automation, Microsoft Power Automate and IP networking. He also coaches climbing part time at YMCA of Hong Kong, working with SEN students and elderly participants, and has competed with the Hong Kong national speed and ice climbing teams.</p>
+        <p>The main portfolio is <a href="https://tototofu.com/">tototofu.com</a>. This hub has a narrower job: keep the public code, live pages and supporting records easy to find and easy to verify.</p>
+      </section>
+
+      <section aria-labelledby="what-is-here">
+        <h2 id="what-is-here">What is here</h2>
+        <ul class="route-list">
+          <li><strong>Background:</strong> the <a href="./man-to-lai/">profile page</a> lists education, experience, skills, languages and named certifications.</li>
+          <li><strong>Live work:</strong> project entries link to a working page where one exists, so the result can be tried before reading the code.</li>
+          <li><strong>Source code:</strong> every project entry links to its public GitHub repo. Private coursework and private society systems are not listed as public code.</li>
+          <li><strong>Certificates:</strong> the short summary below links to the full list of 64 certificates on the portfolio site.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="selected-work">
+        <h2 id="selected-work">Selected work</h2>
+        <article class="project">
+          <h3><a href="https://tototofu123.github.io/perihel/">Perihel and agent-bus</a></h3>
+          <p>Perihel is a local AI companion for dictation, quick notes and reminders. Agent-bus is the local message layer that lets separate AI agents share rooms, see who is available and hand work to each other. Together they show the current focus: useful AI tools that keep control and data close to the user.</p>
+          <p class="small">Pages: <a href="https://tototofu123.github.io/perihel/">Perihel</a> and <a href="https://tototofu123.github.io/agent-bus/">agent-bus</a></p>
+        </article>
+        <article class="project">
+          <h3><a href="https://tototofu123.github.io/inclusive-tourism-decision-platform/">Inclusive tourism decision platform</a></h3>
+          <p>A solo hackathon project for planning trips around accessibility needs. It starts with Kowloon to keep the scope workable, uses place data with accessibility details, and lets a user compare options before building a route.</p>
+          <p class="small">Page: <a href="https://tototofu123.github.io/inclusive-tourism-decision-platform/">inclusive-tourism-decision-platform</a></p>
+        </article>
+        <article class="project">
+          <h3><a href="https://tototofu123.github.io/ocr-mcp/">OCR model comparison</a></h3>
+          <p>A comparison of OCR models for document reading, including PaddleOCR and olmOCR through llama.cpp. The point is practical: check which model reads real documents best before wiring it into a larger AI workflow.</p>
+          <p class="small">Page: <a href="https://tototofu123.github.io/ocr-mcp/">ocr-mcp</a></p>
+        </article>
+        <article class="project">
+          <h3><a href="https://hkustclimbingsociety.vercel.app/">HKUST Climbing Society website</a></h3>
+          <p>The public website for the HKUST Climbing Society, maintained alongside climbing coaching and competition work. It is separate from the society internal app, which is private.</p>
+          <p class="small">Site: <a href="https://hkustclimbingsociety.vercel.app/">hkustclimbingsociety.vercel.app</a></p>
+        </article>
+      </section>
+
       <section aria-labelledby="certificates">
         <h2 id="certificates">Certificates</h2>
         <div class="well">
-          <p>64 certificates from online courses taken over the past couple of years. Full list at <a href="https://tototofu.com/certificates">tototofu.com/certificates</a>.</p>
+          <p>64 certificates from online courses taken over the past couple of years. They include Google professional certificates in cybersecurity, data analytics, IT automation with Python, UX design and AI, plus Anthropic AI Fluency and Model Context Protocol courses, AWS Educate badges and HKUST AI literacy credentials.</p>
+          <p>The full list, with issuers and dates where available, is at <a href="https://tototofu.com/certificates">tototofu.com/certificates</a>. The <a href="./man-to-lai/">profile page</a> names the main certifications in a shorter table.</p>
         </div>
       </section>
 
       <section aria-labelledby="projects">
         <h2 id="projects">Projects</h2>
-        <p class="muted">Public repos on GitHub. List checked on 7 December 2026.</p>
+        <p class="muted">Public repos on GitHub, with live pages where available. List checked on 15 December 2026.</p>
 
         <article class="project">
           <h3><a href="https://github.com/tototofu123/openhere">openhere</a></h3>
@@ -129,19 +207,19 @@ footer p { margin-bottom: var(--space-xs); }
 
         <article class="project">
           <h3><a href="https://github.com/tototofu123/hk-bus-fetch">hk-bus-fetch</a></h3>
-          <p>Page that uses KMB data and location to show when the next buses are actually coming.</p>
+          <p>Hong Kong bus page that uses KMB arrival data and the browser location to show nearby stops and when the next buses are actually coming. It is meant for the quick check before leaving, not for planning a whole journey.</p>
           <p class="small">Code: <a href="https://github.com/tototofu123/hk-bus-fetch">github.com/tototofu123/hk-bus-fetch</a> and the live page is at <a href="https://tototofu123.github.io/hk-bus-fetch/">tototofu123.github.io/hk-bus-fetch</a></p>
         </article>
 
         <article class="project">
           <h3><a href="https://github.com/tototofu123/CypherLabEncryption">CypherLabEncryption</a></h3>
-          <p>Built while learning about encryption. A few common methods can be tried to see what happens to a message when it is encrypted, and each method has a short explanation next to it.</p>
+          <p>Built while learning about encryption, with common methods that can be tried on a message and short explanations beside each one. The public web demo is offline while missing source files are restored, so only the code repo is linked here.</p>
           <p class="small">Code: <a href="https://github.com/tototofu123/CypherLabEncryption">github.com/tototofu123/CypherLabEncryption</a></p>
         </article>
 
         <article class="project">
           <h3><a href="https://github.com/tototofu123/shufflerip">shufflerip</a></h3>
-          <p>Small web page that shuffles a playlist in a way that brings back songs that had been forgotten in there.</p>
+          <p>Small web page for reshuffling a playlist so songs buried by normal shuffle can come back into rotation. It is a simple listening tool, built for playlists that have grown too familiar in the same order.</p>
           <p class="small">Code: <a href="https://github.com/tototofu123/shufflerip">github.com/tototofu123/shufflerip</a> and you can try it at <a href="https://tototofu123.github.io/shufflerip/">tototofu123.github.io/shufflerip</a></p>
         </article>
 
@@ -165,7 +243,7 @@ footer p { margin-bottom: var(--space-xs); }
 
         <article class="project">
           <h3><a href="https://github.com/tototofu123/tototofu123.github.io">tototofu123.github.io</a></h3>
-          <p>Repo that runs the current website.</p>
+          <p>Repo that runs this hub. It holds the project index, profile page, privacy page, sitemap and the links out to live demos and public code.</p>
           <p class="small">Code: <a href="https://github.com/tototofu123/tototofu123.github.io">github.com/tototofu123/tototofu123.github.io</a> and the page itself is at <a href="https://tototofu123.github.io/">tototofu123.github.io</a></p>
         </article>
 
@@ -177,7 +255,7 @@ footer p { margin-bottom: var(--space-xs); }
 
         <article class="project">
           <h3><a href="https://github.com/tototofu123/hkust_climb_soc_web">hkust_climb_soc_web</a></h3>
-          <p>Website for the HKUST Climbing Society. It runs on Vercel.</p>
+          <p>Public website for the HKUST Climbing Society. It runs on Vercel and is separate from the private internal app used for society operations.</p>
           <p class="small">Code: <a href="https://github.com/tototofu123/hkust_climb_soc_web">github.com/tototofu123/hkust_climb_soc_web</a> and the site is at <a href="https://hkustclimbingsociety.vercel.app/">hkustclimbingsociety.vercel.app</a></p>
         </article>
 
@@ -189,8 +267,8 @@ footer p { margin-bottom: var(--space-xs); }
 
         <article class="project">
           <h3><a href="https://github.com/tototofu123/mywebsite">mywebsite</a></h3>
-          <p>Portfolio site, with more written about the projects and the things worked on.</p>
-          <p class="small">Code: <a href="https://github.com/tototofu123/mywebsite">github.com/tototofu123/mywebsite</a></p>
+          <p>Source repo for lai.codes, the second portfolio site, with project writing and CV files. The main portfolio remains tototofu.com.</p>
+          <p class="small">Code: <a href="https://github.com/tototofu123/mywebsite">github.com/tototofu123/mywebsite</a> and the site is at <a href="https://lai.codes/">lai.codes</a></p>
         </article>
 
         <article class="project">
@@ -199,16 +277,22 @@ footer p { margin-bottom: var(--space-xs); }
           <p class="small">Code: <a href="https://github.com/tototofu123/stm32">github.com/tototofu123/stm32</a> and the live page is at <a href="https://tototofu123.github.io/stm32/">tototofu123.github.io/stm32</a></p>
         </article>
       </section>
+
+      <section aria-labelledby="contact">
+        <h2 id="contact">Contact</h2>
+        <p>For graduate AI roles, project questions or corrections to this page, use <a href="https://www.linkedin.com/in/lai-man-to">LinkedIn</a> or <a href="https://github.com/tototofu123">GitHub</a>. The portfolio at <a href="https://tototofu.com/">tototofu.com</a> is the main public page, and <a href="https://lai.codes/">lai.codes</a> holds the second portfolio and CV files.</p>
+      </section>
     </main>
 
     <hr class="rule--double" />
 
     <footer>
       <p class="small">Man To Lai, HKUST Computer Engineering and AI.</p>
-      <p class="small">Last updated 7 Dec 2026.</p>
+      <p class="small">Last updated 15 Dec 2026.</p>
       <p class="small">
         <a href="https://tototofu.com/">tototofu.com</a> |
-        <a href="https://lai.codes">lai.codes</a> |
+        <a href="https://lai.codes/">lai.codes</a> |
+        <a href="https://tototofu123.github.io/man-to-lai/">Profile</a> |
         <a href="https://tototofu.com/certificates">Certificates</a> |
         <a href="https://tototofu.eu.cc/">Perihel daily</a> |
         <a href="https://laimanto.eu.cc/">LinkedIn status</a> |

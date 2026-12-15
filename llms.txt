@@ -13,19 +13,18 @@ Lai Man To is an AI engineer in Hong Kong. He studies Computer Engineering and A
 - https://tototofu.com/certificates : All 64 certificates
 
 ## Demos
-- https://tototofu123.github.io/mini-projects : Mini projects, games and small tools
-- https://tototofu123.github.io/shufflerip : ShuffleRip, playlist randomiser
-- https://tototofu123.github.io/CypherLabEncryption : CypherLab, encryption methods demo
-- https://tototofu123.github.io/food-truck-game : Food truck game, lofi prototype
+- https://tototofu123.github.io/mini-projects/ : Mini projects, games and small tools
+- https://tototofu123.github.io/shufflerip/ : ShuffleRip, playlist randomiser
+- https://tototofu123.github.io/food-truck-game/ : Food truck game, lofi prototype
 
 ## Projects
-- https://github.com/tototofu123/perihel : Perihel, local AI companion
-- https://github.com/tototofu123/agent-bus : Agent bus, local message bus for AI agents
-- https://github.com/tototofu123/openhere : OpenHere, window placement utility
-- https://github.com/tototofu123/hk-bus-fetch : Hong Kong bus arrival finder
-- https://github.com/tototofu123/ocr-mcp : OCR model comparison platform
-- https://github.com/tototofu123/stm32 : STM32 tank game
-- https://github.com/tototofu123/inclusive-tourism-decision-platform : Inclusive tourism decision platform, hackathon project
+- https://tototofu123.github.io/perihel/ : Perihel, local AI companion
+- https://tototofu123.github.io/agent-bus/ : Agent bus, local message bus for AI agents
+- https://tototofu123.github.io/openhere/ : OpenHere, window placement utility
+- https://tototofu123.github.io/hk-bus-fetch/ : Hong Kong bus arrival finder
+- https://tototofu123.github.io/ocr-mcp/ : OCR model comparison platform
+- https://tototofu123.github.io/stm32/ : STM32 tank game
+- https://tototofu123.github.io/inclusive-tourism-decision-platform/ : Inclusive tourism decision platform, solo hackathon project
 - https://hkustclimbingsociety.vercel.app/ : HKUST Climbing Society site
 
 ## Daily
